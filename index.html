@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO-APP</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="app">
+  <header class="header">
+        <h1>Todo App</h1>
+        <p class="sub">A small, fast todo app with localStorage</p>
+  </header>
+
+  <section class="new-todo">
+        <input id="todo-input" type="text" placeholder="What do you want to do?" autofocus />
+        <button id="add-btn">Add</button>
+  </section>
+
+  <section class="controls">
+      <div class="filters">
+            <button data-filter="all" class="filter-btn active">All</button>
+            <button data-filter="active" class="filter-btn">Active</button>
+            <button data-filter="completed" class="filter-btn">Completed</button>
+      </div>
+      <div class="actions">
+            <span id="count">0 items</span>
+            <button id="clear-completed">Clear completed</button>
+      </div>
+  </section>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+  <footer class="footer">
+        <small>all right resevered @ 2025 — Save happens in your browser (localStorage)</small>
+  </footer>
+</main>
+    <script src="./index.js"></script>
+</body>
+</html>
